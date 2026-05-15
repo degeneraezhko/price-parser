@@ -116,7 +116,7 @@ def run(config_path: str, export: str = None):
         db.add(name, url, price)
 
         if prev and price < prev:
-            logger.info(f"PRICE DROP: {name} — {last} → {price}")
+            logger.info(f"PRICE DROP: {name} — {prev} → {price}")
 
         if target and price <= target:
             logger.info(f"TARGET REACHED: {name} — {price} <= {target}")
