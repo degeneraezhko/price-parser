@@ -112,10 +112,10 @@ def run(config_path: str, export: str = None):
         if price is None:
             continue
 
+        prev = db.last_price(name)
         db.add(name, url, price)
-        last = db.last_price(name)
 
-        if last and price < last:
+        if prev and price < prev:
             logger.info(f"PRICE DROP: {name} — {last} → {price}")
 
         if target and price <= target:
