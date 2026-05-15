@@ -1,0 +1,15 @@
+products:
+  - name: "Ноутбук X"
+    url: "https://example.com/product/123"
+    selector: ".price-current"
+    target_price: 50000
+
+  - name: "Смартфон Y"
+    url: "https://example.com/product/456"
+    selector: "[data-price]"
+    target_price: 30000
+
+settings:
+  db_path: "prices.db"
+  export_dir: "exports/"
+  notify_on_drop: true
